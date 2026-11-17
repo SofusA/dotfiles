@@ -26,6 +26,7 @@ brew "cowsay"
 brew "markdown-oxide"
 brew "cloudflared"
 brew "zellij"
+brew "qobine-tui"
 
 tap "sofusa/tap"
 brew "bicep-langserver"
