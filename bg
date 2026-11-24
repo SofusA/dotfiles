@@ -18,6 +18,7 @@ messages=(
   "Godt mel gir glad pølse"
   "Pølse, mel, lykke, denne vej"
   "Pølsemøllen - siden 1834"
+  "Det kan godt blive lidt: Hapsi hapsi"
 )
 
 random_message="${messages[$RANDOM % ${#messages[@]}]}"
