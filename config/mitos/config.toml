@@ -9,6 +9,8 @@ end-of-line-diagnostics = "hint"
 welcome-screen = false
 icons = true
 
+auto-info-delay = 500
+
 jump-label-alphabet = "abcdefghijklmnoprstuvwyz"
 
 [editor.lsp]
@@ -21,6 +23,9 @@ enable = true
 insert = "bar"
 normal = "block"
 select = "underline"
+
+[editor.picker]
+show-keybindings = false
 
 [editor.file-picker]
 hidden = false
@@ -117,6 +122,15 @@ l = "increment"
 L = "decrement"
 
 g = ":insert-output uuidgen"
+
+[keys.normal.c.c] # change case
+p = "switch_to_upper_camel_case"
+u = "switch_to_uppercase"
+l = "switch_to_lowercase"
+c = "switch_to_lower_camel_case"
+s = "switch_to_snake_case"
+k = "switch_to_kebab_case"
+t = "switch_to_title_case"
 
 [keys.normal.space]
 f = "file_picker_in_current_working_directory"
