@@ -27,12 +27,12 @@ brew "markdown-oxide"
 brew "cloudflared"
 brew "zellij"
 brew "qobine-tui"
+brew "mitos"
 
 tap "sofusa/tap"
 brew "bicep-langserver"
 brew "text-wallpaper", args: ["HEAD"]
 brew "rssbook", args: ["HEAD"]
-brew "mitos", args: ["HEAD"]
 
 tap "hashicorp/tap"
 brew "terraform"
