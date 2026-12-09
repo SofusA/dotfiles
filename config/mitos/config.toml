@@ -94,6 +94,7 @@ c = ":q"
 [keys.normal.backspace.f]
 backspace = ":q!"
 w = ":w!"
+r = ":reload!"
 b = ":buffer-close!"
 c = ":q!"
 
